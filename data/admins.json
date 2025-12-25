@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a1",
+    "name": "Simha Rif",
+    "username": "admin1",
+    "password": "$2b$13$mUj8IfduC.A6n/7gjbVzP.obrHZi5lqBLNvbEM7NEGEAeZJg1m/Tq"
+  },
+  {
+    "id": "a2",
+    "name": "Yoathan Hakatan",
+    "username": "admin2",
+    "password": "$2b$13$OTq.bee1/irw.izbGVLPd.qJ3XolwOUnW8g6xqMEBsdM5nX9rvJsS"
+  },
+  {
+    "id": "a3",
+    "name": "Avi Ron",
+    "username": "admin3",
+    "password": "$2b$13$SeQjtTe5dD3uBP9dLmdLrOP1DGFyKTV.J8cjAnyJlBzH6QYIk3owW"
+  }
+]
